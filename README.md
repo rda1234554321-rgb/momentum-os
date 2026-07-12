@@ -46,6 +46,10 @@ The team runs this on themselves:
 5. **Wins ledger**, tiered, callable anytime.
 6. **End-of-day roadmap**: "You closed 80% of today's target."
 
+## More free tools from Khun Camp
+
+- **[Upload OS](https://github.com/rda1234554321-rgb/upload-os)** — turn any video transcript into a complete YouTube upload package. Same idea, for creators.
+
 ## License
 
 MIT. Use it, fork it, build on it. See [LICENSE](LICENSE).
